@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  feedback-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: course-feedback-collector
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
